@@ -1,0 +1,66 @@
+<!doctype html><html lang="it"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FOSSR | Richiesta accesso ORP-F1</title><link rel="stylesheet" href="style.css"><script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script><script defer src="app.js"></script></head><body><header class="masthead"><div class="wrap"><img class="brand-logo" src="logo-fossr-orp.png" alt="Logo FOSSR - Online Research Panel"><div class="eyebrow">FOSSR · ORP-F1</div><h1>Richiesta di accesso al Panel</h1><p>Compila le sei sezioni, verifica gli allegati e invia i dati. La ricevuta PDF viene scaricata sul dispositivo.</p></div></header><main class="wrap"><div class="notice"><strong>Attenzione:</strong> il PDF non viene allegato alla mail Web3Forms. Gli allegati PDF sono controllati localmente ma non vengono trasmessi da questa versione. Per inviare file è necessario un servizio con upload supportato o un backend. Non inserire dati personali sensibili nei campi liberi se non autorizzato.</div><form id="orpForm"><input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY"><input type="hidden" name="subject" value="Nuova richiesta FOSSR ORP-F1"><input type="hidden" name="from_name" value="FOSSR ORP-F1"><section class="card" aria-labelledby="s1"><h2 id="s1" class="section-header">1. Dati del richiedente</h2><div class="card-body"><div class="grid">
+<div class="field"><label for="nome_cognome">Nome e cognome *</label><input id="nome_cognome" name="nome_cognome" type="text" required></div>
+<div class="field"><label for="ente">Ente / istituzione *</label><input id="ente" name="ente" type="text" required></div>
+<div class="field"><label for="dipartimento">Dipartimento</label><input id="dipartimento" name="dipartimento" type="text"></div>
+<div class="field"><label for="ruolo">Ruolo *</label><input id="ruolo" name="ruolo" type="text" required></div>
+<div class="field"><label for="email">Email istituzionale *</label><input id="email" name="email" type="email" required></div>
+<div class="field"><label for="telefono">Telefono</label><input id="telefono" name="telefono" type="tel"></div>
+<div class="field"><label for="orcid">ORCID</label><input id="orcid" name="orcid" type="text"></div>
+<div class="field"><label for="paese">Paese dell’istituzione *</label><input id="paese" name="paese" type="text" required></div>
+<div class="field"><label for="gruppo_ricerca">Altri componenti del gruppo di ricerca (nome, ente, ruolo)</label><textarea id="gruppo_ricerca" name="gruppo_ricerca" rows="4"></textarea></div>
+<div class="field"><label for="categoria">Categoria richiedente *</label><select id="categoria" name="categoria" required><option value="">Seleziona...</option><option value="Ricercatore/docente">Ricercatore/docente</option><option value="Dottorando/assegnista">Dottorando/assegnista</option><option value="Ufficio statistico PA">Ufficio statistico PA</option><option value="Decisore pubblico">Decisore pubblico</option><option value="Altro">Altro</option></select></div>
+<div class="field"><label for="categoria_altro">Specificare altra categoria</label><input id="categoria_altro" name="categoria_altro" type="text"></div>
+<div class="field"><label for="cv">Curriculum vitae PDF, max 5 MB *</label><input id="cv" name="cv" type="file" accept=".pdf,application/pdf" required></div>
+</div></div></section>
+<section class="card" aria-labelledby="s2"><h2 id="s2" class="section-header">2. Progetto di ricerca</h2><div class="card-body"><div class="grid">
+<div class="field"><label for="titolo">Titolo del progetto *</label><input id="titolo" name="titolo" type="text" required></div>
+<div class="field"><label for="acronimo">Acronimo</label><input id="acronimo" name="acronimo" type="text"></div>
+<div class="field"><label for="finanziatore">Ente finanziatore</label><input id="finanziatore" name="finanziatore" type="text"></div>
+<div class="field"><label for="data_inizio">Data inizio *</label><input id="data_inizio" name="data_inizio" type="date" required></div>
+<div class="field"><label for="data_fine">Data fine *</label><input id="data_fine" name="data_fine" type="date" required></div>
+<div class="field"><label for="abstract">Abstract *</label><textarea id="abstract" name="abstract" rows="4" required></textarea></div>
+<div class="field"><label for="domande_ricerca">Domande di ricerca *</label><textarea id="domande_ricerca" name="domande_ricerca" rows="4" required></textarea></div>
+<div class="field"><label for="rilevanza">Rilevanza scientifica e benefici attesi *</label><textarea id="rilevanza" name="rilevanza" rows="4" required></textarea></div>
+<div class="field"><label for="note">Note</label><textarea id="note" name="note" rows="4"></textarea></div>
+</div></div></section>
+<section class="card" aria-labelledby="s3"><h2 id="s3" class="section-header">3. Rilevazione proposta</h2><div class="card-body"><div class="grid">
+<div class="field"><label for="temi">Temi della rilevazione *</label><textarea id="temi" name="temi" rows="4" required></textarea></div>
+<div class="field"><label for="num_domande">Numero di domande *</label><input id="num_domande" name="num_domande" type="number" min="1" step="1" required></div>
+<div class="field"><label for="durata">Durata prevista (minuti) *</label><input id="durata" name="durata" type="number" min="1" step="1" required></div>
+<div class="field"><label for="popolazione">Popolazione target *</label><textarea id="popolazione" name="popolazione" rows="4" required></textarea></div>
+<div class="field"><label for="numerosita">Numerosità richiesta *</label><input id="numerosita" name="numerosita" type="number" min="1" step="1" required></div>
+<div class="field"><label for="quote">Quote o stratificazione richieste</label><textarea id="quote" name="quote" rows="4"></textarea></div>
+<div class="field"><label for="numero_onde">Numero di rilevazioni previste *</label><input id="numero_onde" name="numero_onde" type="number" min="1" step="1" required></div>
+<div class="field"><label for="longitudinale">Ricontattare gli stessi rispondenti? *</label><select id="longitudinale" name="longitudinale" required><option value="">Seleziona...</option><option value="No">No</option><option value="Sì">Sì</option></select></div>
+<div class="field"><label for="periodo">Periodo desiderato di somministrazione *</label><input id="periodo" name="periodo" type="text" required></div>
+<div class="field"><label for="esigenze">Esigenze particolari di somministrazione</label><textarea id="esigenze" name="esigenze" rows="4"></textarea></div>
+<div class="field"><label for="questionario">Bozza questionario PDF, max 5 MB *</label><input id="questionario" name="questionario" type="file" accept=".pdf,application/pdf" required></div>
+</div></div></section>
+<section class="card" aria-labelledby="s4"><h2 id="s4" class="section-header">4. Dati personali e aspetti etici</h2><div class="card-body"><div class="grid">
+<div class="field"><label for="categorie_particolari">Raccolta di categorie particolari di dati personali? *</label><select id="categorie_particolari" name="categorie_particolari" required><option value="">Seleziona...</option><option value="No">No</option><option value="Sì">Sì</option></select></div>
+<div class="field"><label for="dati_sensibili">Quali dati e con quale finalità</label><textarea id="dati_sensibili" name="dati_sensibili" rows="4"></textarea></div>
+<div class="field"><label for="finalita_trattamento">Finalità del trattamento *</label><textarea id="finalita_trattamento" name="finalita_trattamento" rows="4" required></textarea></div>
+<div class="field"><label for="base_giuridica">Base giuridica proposta *</label><textarea id="base_giuridica" name="base_giuridica" rows="4" required></textarea></div>
+<div class="field"><label for="stato_etica">Stato approvazione comitato etico *</label><select id="stato_etica" name="stato_etica" required><option value="">Seleziona...</option><option value="Non richiesta">Non richiesta</option><option value="Richiesta e in corso">Richiesta e in corso</option><option value="Ottenuta">Ottenuta</option></select></div>
+<div class="field"><label for="conservazione">Periodo di conservazione richiesto *</label><input id="conservazione" name="conservazione" type="text" required></div>
+<div class="field"><label for="trasferimento_see">Trasferimento dati fuori dallo SEE? *</label><select id="trasferimento_see" name="trasferimento_see" required><option value="">Seleziona...</option><option value="No">No</option><option value="Sì">Sì</option></select></div>
+<div class="field"><label for="paese_garanzie">Paese di destinazione e garanzie</label><textarea id="paese_garanzie" name="paese_garanzie" rows="4"></textarea></div>
+<div class="field"><label for="approvazione_etica">Approvazione etica PDF, max 5 MB (facoltativa)</label><input id="approvazione_etica" name="approvazione_etica" type="file" accept=".pdf,application/pdf"></div>
+</div></div></section>
+<section class="card" aria-labelledby="s5"><h2 id="s5" class="section-header">5. Esiti, Open Science e contribuzione</h2><div class="card-body"><div class="grid">
+<div class="field"><label for="prodotti_attesi">Prodotti scientifici attesi *</label><textarea id="prodotti_attesi" name="prodotti_attesi" rows="4" required></textarea></div>
+<div class="field"><label for="deposito_risultati">Piano di condivisione/deposito dei risultati</label><textarea id="deposito_risultati" name="deposito_risultati" rows="4"></textarea></div>
+<div class="field"><label for="embargo">Periodo di embargo richiesto</label><input id="embargo" name="embargo" type="text"></div>
+<label class="check"><input type="checkbox" name="open1" value="Sì" required> <span>Impegno alla citazione del supporto FOSSR *</span></label>
+<label class="check"><input type="checkbox" name="open2" value="Sì" required> <span>Impegno a rispettare le condizioni di accesso e uso *</span></label>
+<label class="check"><input type="checkbox" name="open3" value="Sì" required> <span>Impegno alla diffusione dei risultati secondo le regole applicabili *</span></label>
+<label class="check"><input type="checkbox" name="open_cloud" value="Sì"> <span>Valuto il deposito dei dati in FOSSR Open Cloud</span></label>
+</div></div></section>
+<section class="card" aria-labelledby="s6"><h2 id="s6" class="section-header">6. Dichiarazioni</h2><div class="card-body"><div class="grid">
+<label class="check"><input type="checkbox" name="dec1" value="Sì" required> <span>Dichiaro che le informazioni fornite sono veritiere *</span></label>
+<label class="check"><input type="checkbox" name="dec2" value="Sì" required> <span>Dichiaro che la richiesta non riguarda ricerche di mercato *</span></label>
+<label class="check"><input type="checkbox" name="dec3" value="Sì" required> <span>Accetto la User Access Policy applicabile *</span></label>
+<label class="check"><input type="checkbox" name="dec4" value="Sì" required> <span>Dichiaro di aver preso visione dell’informativa privacy *</span></label>
+<label class="check"><input type="checkbox" name="dec5" value="Sì" required> <span>Mi impegno a non reidentificare i rispondenti *</span></label>
+<label class="check"><input type="checkbox" name="dec6" value="Sì" required> <span>Mi impegno a non redistribuire i dati in violazione delle condizioni *</span></label>
+</div></div></section><div class="actions"><button id="submitBtn" type="submit">Genera PDF e invia dati</button><p id="status" role="status" aria-live="polite"></p></div></form><div class="form-bands" aria-hidden="true"><div class="band-gradient"></div><div class="band-blue"></div></div><footer>FOSSR ORP-F1 · Documento di richiesta</footer></main></body></html>
